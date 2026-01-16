@@ -16,6 +16,9 @@ import DoctorDetailsList from "../Pages/DoctorDetailsList/DoctorDetailsList";
 import DoctorProfile from "../Pages/DoctorProfile.jsx/DoctorProfile";
 import DoctorChatbot from "../Pages/DoctorChatbot/DoctorChatbot";
 import Location from "../Pages/Location/Location";
+import UserChat from "../Pages/UserChat/UserChat";
+import AdminChat from "../Pages/AdminChat/AdminChat";
+
 
 
 
@@ -95,6 +98,15 @@ export const router = createBrowserRouter([
        path: "/location",
        element: <Location />,
       },
+      {
+     path: "/userchat",
+     element: <UserChat />,
+      },
+     {
+     path: "/adminchat",
+    element: <AdminChat />,
+     },
+
 
 
      
